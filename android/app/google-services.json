@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "621386242855",
+    "firebase_url": "https://home-rental-marketplace-b5c20-default-rtdb.firebaseio.com",
+    "project_id": "home-rental-marketplace-b5c20",
+    "storage_bucket": "home-rental-marketplace-b5c20.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:621386242855:android:94e63b338ea41a7b092702",
+        "android_client_info": {
+          "package_name": "com.example.home_rental_marketplace"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "621386242855-isi6ffu8e11cvpsrcsdqj2jeee1vf6el.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.home_rental_marketplace",
+            "certificate_hash": "cf8536aa86bdbc777ac32fea1875aaa8fcf2d8db"
+          }
+        },
+        {
+          "client_id": "621386242855-0leaejhtcubfdp0us0n0dvvthkf7l6ub.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5LfadWBW2nu5oyHITLYTU0GG7B9XkZEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "621386242855-0leaejhtcubfdp0us0n0dvvthkf7l6ub.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "621386242855-85ooefkqclarsgdhvgsn8o8l6filn02t.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.homeRentalMarketplace"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
